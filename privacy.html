@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | 大人の交換日記</title>
+<style>
+  :root { --bg:#faf9fc; --card:#ffffff; --ink:#23202e; --muted:#6b6680; --accent:#6f5ad6; --line:#e9e6f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif; line-height:1.85; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 80px; }
+  header.brand { display:flex; align-items:center; gap:12px; padding:18px 0 8px; }
+  header.brand .dot { width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,#7b66e0,#3a3566); }
+  header.brand b { font-size:15px; color:var(--muted); font-weight:700; letter-spacing:.02em; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:28px 30px; margin-top:14px; box-shadow:0 2px 18px rgba(60,40,120,.05); }
+  h1 { font-size:24px; margin:.2em 0 .4em; }
+  h2 { font-size:18px; margin:1.6em 0 .4em; color:var(--accent); }
+  h3 { font-size:15px; margin:1.1em 0 .3em; }
+  p,li { font-size:14.5px; color:#33303d; }
+  ul { padding-left:1.25em; }
+  hr { border:none; border-top:1px solid var(--line); margin:1.6em 0; }
+  a { color:var(--accent); }
+  nav.top { font-size:13px; margin-bottom:6px; }
+  footer { text-align:center; color:var(--muted); font-size:12px; margin-top:26px; }
+</style></head><body><div class="wrap">
+<header class="brand"><div class="dot"></div><b>大人の交換日記</b></header>
+<nav class="top"><a href="./index.html">← トップ</a></nav>
+<div class="card">
+<h1>プライバシーポリシー</h1>
+<p>最終更新日: 2026-05-27</p>
+<p>「大人の交換日記」 (以下「本アプリ」) は、 ユーザーの皆さまの個人情報を大切に取り扱うことをお約束します。 本プライバシーポリシーは、 本アプリにおける個人情報の取扱いについて定めるものです。</p>
+<hr>
+<h2>1. 取得する情報</h2>
+<p>本アプリは以下の情報を取得します。</p>
+<h3>1-1. ユーザーが入力した情報</h3>
+<ul>
+<li>音声録音データ (= 録音した音声ファイル)</li>
+<li>テキスト入力データ (= 日記本文、 軸、 ネタ、 補足等)</li>
+<li>インポートされたテキストファイルの内容</li>
+<li>ニックネーム (任意)</li>
+</ul>
+<h3>1-2. ユーザーが連携した認証情報</h3>
+<ul>
+<li>メールアドレス (任意・連携時のみ)</li>
+<li>パスワードのハッシュ値 (平文では保存しません)</li>
+</ul>
+<h3>1-3. アプリの動作に必要な情報</h3>
+<ul>
+<li>ユーザー識別子 (UUID、 自動生成)</li>
+<li>アプリ利用日時</li>
+<li>利用プラン情報</li>
+</ul>
+<h3>1-4. デバイス情報</h3>
+<ul>
+<li>端末の OS バージョン (障害解析時のみ参照)</li>
+<li>アプリのバージョン</li>
+</ul>
+<hr>
+<h2>2. 情報の利用目的</h2>
+<p>取得した情報は以下の目的のために利用します。</p>
+<ul>
+<li>日記の作成・保存・表示 (アプリの中核機能)</li>
+<li>AI による文章整形・観察・候補生成</li>
+<li>自分史・取扱説明書などの派生コンテンツ生成</li>
+<li>ユーザーごとのデータ保護 (本人以外がアクセスできない管理)</li>
+<li>機能改善のための統計分析 (個人を特定できない形式で)</li>
+<li>サポート対応・障害解析</li>
+</ul>
+<hr>
+<h2>3. 情報の保管場所と保護</h2>
+<ul>
+<li>データは Supabase 社が提供するクラウドデータベースに保管されます (リージョン: 北米/EU、 暗号化された通信経路で送信)</li>
+<li>データは Row Level Security (RLS) によって本人のみアクセス可能な状態で管理されます</li>
+<li>音声ファイルは 文字起こし後にサーバーから削除します (ローカル一時保存のみ)</li>
+</ul>
+<hr>
+<h2>4. 第三者への提供</h2>
+<p>本アプリは原則として ユーザーの個人情報を第三者に提供しません。 以下の場合を除きます。</p>
+<ul>
+<li>ユーザー本人の同意がある場合</li>
+<li>法令に基づき開示が求められた場合</li>
+</ul>
+<h3>4-1. AI 処理委託先</h3>
+<p>日記の文字起こし、 整形、 観察、 候補生成のために、 以下の AI サービスに <strong>入力テキスト</strong> を送信します:</p>
+<ul>
+<li><strong>OpenAI</strong> (米国): 音声の文字起こし (Whisper)、 埋め込みベクトル生成 (text-embedding-3-small)</li>
+<li><strong>Anthropic</strong> (米国): 文章整形、 観察、 候補生成 (Claude モデル)</li>
+</ul>
+<p>これらの送信内容は処理目的でのみ使用され、 各社の利用規約に基づき適切に管理されます。 学習データへの転用については各社のポリシーに準じます。</p>
+<hr>
+<h2>5. ユーザーの権利</h2>
+<p>ユーザーは以下のことが可能です。</p>
+<ul>
+<li>全データの閲覧・編集・削除</li>
+<li>設定 → データから 全日記の txt 形式エクスポート</li>
+<li>設定 → 開発用 → 全データ削除 から すべての登録情報の削除</li>
+<li>アカウント削除 (= データを完全に消す権利)</li>
+</ul>
+<hr>
+<h2>6. 子どもの利用</h2>
+<p>本アプリは 13 歳以上のユーザーを想定しています。 13 歳未満の方は保護者の同意のもとでご利用ください。</p>
+<hr>
+<h2>7. 取り扱わない情報</h2>
+<p>本アプリは以下を <strong>意図的に取り扱いません</strong>:</p>
+<ul>
+<li>病名・障害名の推定や記録 (もにゃは 病気を診断するものではありません)</li>
+<li>位置情報</li>
+<li>連絡先 (アドレス帳) へのアクセス</li>
+<li>端末内の写真・ファイル (ユーザーが明示的にインポートする txt を除く)</li>
+</ul>
+<hr>
+<h2>8. 本ポリシーの変更</h2>
+<p>本ポリシーの内容は予告なく変更される場合があります。 重要な変更がある場合はアプリ内で通知します。</p>
+<hr>
+<h2>9. お問い合わせ</h2>
+<p>本ポリシーや個人情報の取り扱いに関するお問い合わせは以下まで:</p>
+<ul>
+<li>開発者: suma2 (個人開発)</li>
+<li>メール: <a href="mailto:suma.2012m0025@gmail.com">suma.2012m0025@gmail.com</a></li>
+</ul>
+<p>ご意見・ご質問は前向きに対応します。</p>
+</div>
+<footer>© 2026 Isamu Studio — 大人の交換日記</footer>
+</div></body></html>
